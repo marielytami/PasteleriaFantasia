@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+   <head>
+      <meta charset="UTF-8">
+	  <title>practica 4</title>
+	  <link rel="stylesheet" href="css/menu.css">
+   </head>
+   <body>
+   <!-- código del menú -->
+     <header> <!-- Encabezado, parte superior de un sitio web -->
+	   <nav class="navegacion">
+	       <ul class="menu"> <!--la etiqueta ul es un enlace de navegación -->
+		      <li><a href="#"> inicio </a></li><!--la etiqueta li item declara los elementos de la lista -->
+   <!-- Aquí comienza la opción y el submenú-->
+           <li><a href="#"> Nosotros </a>
+		      <ul class="subm">
+			     <li><a href="https://prepa75ms.wixsite.com/epo75">Página</a></li>
+				 <li><a href="#"> Dirección</a></li>
+			  </ul>
+			</li><!-- la etiqueta a sirve para poder crear un enlace -->
+   <!-- Aqui termina el submenú-->
+                <li><a href="#"> Servicios </a> 
+				   <ul class="submenu">
+				      <li><a href="https://developer.mozilla.org/es/docs/Web/CSS/box-sizing"> Servicio 1</a></li>
+					  <li><a href="#">Servicio 2</a></li> 
+					  <li><a href="#">Servicio 3</a></li>
+				   </ul>
+				</li>
+		        <li><a href="#"> contacto </a></li>
+			</ul>
+		</nav>
+	 </header>
+	 <h1 class="titulo"> PASTELERIA FANTASIA </h1>
+	 <p clasS="parrafo"> Es un lugar donde la creatividad y el sabor se unen para hacer especiales los momentos de nuestros clientes,se dedica a la elaboración de pasteles,pan dulce,gelatinas,pasta seca, pan blaco y bocadillos de alta calidad, preparados con ingredientes frescos y un gran cuidado en cada detalle,su compromiso es ofrecer deliciosos sabores, presentaciones únicas y una experiencia que deja un recuerdo inolvidable en cada persona que la visita.
+	 
+	 <!--Aqui comienza las imagenes el video y el hipervínculo-->
+	
+	<!--Contenedor de imagenes-->
+	<div class="contenedor">
+	
+	    <!--primera imagen-->
+		<img class="img" src="imagenes/imagen3.jpg">
+		
+		<!--Segunda imagen-->
+		<img class="img" src="imagenes/imagen4.jpg">
+		
+	</div>
+	
+	<!--Hipervínculo-->
+	<a class="hipervínculo"
+	   href="https://www.google.com/"
+	   title="El mejor lugar para encontrar más información">
+	   La página de inicio de Google 
+	</a>
+	<p class="parrafo1"> En este video se presenta un recorrido por la pastelería, un lugar donde la tradición, el sabor y la dedicación se refleja en cada detalle.A lo largo del recorrido se pueden observar las instalaciones,la decoración y el ambiente acogedor que ofrecemos a nuestros clientes.Además, se muestra el compromiso con la calidad, la limpieza y el buen servicio, así como la pasión con la que elaboramos nuestros productos.</p>
+	<br><br><br>
+	
+	<!--video-->
+	<!--<video class="video"
+	       src="video/video1.mp4"
+		   controls
+		   poster="posterimage.jpg">
+		Lo sentimos. Este vídeo no puede ser reproducido en tu navegador.
+	</video>-->
+	  <div class="contenedor-video">
+        <h1>Mi Video</h1>
+
+        <video controls>
+            <source src="video/video1.mp4" type="video/mp4">
+            Tu navegador no soporta videos.
+        </video>
+
+    </div>
+	<p class="parrafo1"> La siguiente tabla presenta algunos de los principales productos que ofrece mi pastelería, junto con los tamaños o presentaciones y sus costos aproximados.En ella se incluyen productos como pan dulce, pan blanco, pasteles y pasta seca.Esta información permite a los clientes conocer la variedad de productos disponibles y elegir la opción que mejor se adapte a sus necesidades.La tabla facilita la organización de la información y una visión clara del catálogo de productos.</p>
+	  <div id="tabla"> <!-- la etiqueta div sirve para crear diversiones, crear secciones o agrupar contenido -->
+	     <table> <!-- la etiqueta table sirve para crear tablas -->
+		  <thead> <!-- contiene un bloque de filas en el encabezado -->
+		   <tr> <!-- la etiqueta tr Define una fila de la tabla-->
+		    <th>Descripción</th><th>Tamaños e Cantidades</th><th>Costo</th><!-- La etiqueta th define una celda como encabezado-->
+		</tr>
+	  </thead>
+	    <tr>
+		 <td>Pan de Dulce </td><td>Unico </td><td>$ 25</td><!-- La etiqueta td define la celda de una tabla que contiene datos-->
+	   </tr>
+	   <tr>
+	     <td>Pan Blanco </td><td>Unico </td><td>$ 4</td>
+	   </tr>
+	   <tr>
+	     <td>Pasteles </td><td>Tipo de Tamaño </td><td>$ 560</td>
+	   </tr>
+	   <tr>
+	     <td>Pasta Seca </td><td>1/4 1/2 1kg </td><td> $ 250</td>
+	   </tr>
+	 </table>
+   </div>
+  </body>
+</html>

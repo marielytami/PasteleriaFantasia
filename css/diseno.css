@@ -1,0 +1,48 @@
+.contenedor{
+	text-align: center;
+}
+
+/*Diseño de las imagenes*/
+.img{
+	width: 300px;
+	height: 300px;
+	padding: 10px;
+	margin: 10px; 
+	border: 2px solid black;
+	
+	display: inline-block;
+}
+
+/*diseño del hipervinculo*/
+.hipervinculo{ 
+    float: left;
+	font-size: large; 
+}
+
+/*diseño del video*/
+.video{
+	width: 500px;
+	height: 500px; 
+	float: left;
+}
+
+/*diseñodel texto imagen*/
+p.im{
+	color: blue;
+	font-family: cursive;
+	font-size: x-large; 
+}
+
+/*Diseño del texto hipervinculo*/
+p.hi{
+	color: green;
+	font-family: cursive;
+	font-size: x-large;
+}
+
+/*diseño del texto video*/
+p.vi{
+	color: orange;
+	font-family: cursive;
+	font-size: x-large;
+}
